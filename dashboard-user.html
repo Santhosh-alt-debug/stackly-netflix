@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>My Dashboard — Stackly</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="dash-page">
+  <aside class="sidebar">
+    <div class="sidebar-brand" data-logo-click>STACK<span>LY</span></div>
+    <nav class="sidebar-nav">
+      <div class="sidebar-section-label">Watch</div>
+      <a class="sidebar-link active" href="#"><span class="s-icon">🏠</span> Home</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">▶</span> Continue Watching</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">❤️</span> My List</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">⬇️</span> Downloads</a>
+      <div class="sidebar-section-label">Browse</div>
+      <a class="sidebar-link" href="movies.html"><span class="s-icon">🎬</span> Movies</a>
+      <a class="sidebar-link" href="series.html"><span class="s-icon">📺</span> Series</a>
+      <a class="sidebar-link" href="originals.html"><span class="s-icon">⚡</span> Originals</a>
+      <div class="sidebar-section-label">Account</div>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">⚙️</span> Settings</a>
+      <a class="sidebar-link" href="#" data-logout><span class="s-icon">🚪</span> Logout</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="dash-avatar">U</div>
+        <div><div class="sidebar-username" id="dash-username">User</div><div class="sidebar-role">Standard Plan</div></div>
+      </div>
+    </div>
+  </aside>
+  <main class="dash-main">
+    <div class="dash-topbar">
+      <div class="dash-page-title">My Dashboard</div>
+      <div class="dash-topbar-right">
+        <span style="font-size:0.78rem;color:var(--dim)">🎬 Viewer Account</span>
+        <a href="plans.html" class="btn-nav-signup" style="font-size:0.62rem;padding:7px 14px">Upgrade Plan</a>
+      </div>
+    </div>
+    <div class="dash-content">
+      <div class="dash-welcome">Welcome back, <span id="dash-welcome-name">User</span> 🎬</div>
+      <p class="dash-sub">Your cinema is ready. Pick up where you left off.</p>
+      <div class="dash-stats">
+        <div class="dash-stat"><div class="dash-stat-icon">▶</div><div><div class="dash-stat-num">47</div><div class="dash-stat-label">Titles Watched</div></div></div>
+        <div class="dash-stat"><div class="dash-stat-icon">❤️</div><div><div class="dash-stat-num">12</div><div class="dash-stat-label">In My List</div></div></div>
+        <div class="dash-stat"><div class="dash-stat-icon">⬇️</div><div><div class="dash-stat-num">8</div><div class="dash-stat-label">Downloads</div></div></div>
+        <div class="dash-stat"><div class="dash-stat-icon">⏱️</div><div><div class="dash-stat-num">142h</div><div class="dash-stat-label">Watch Time</div></div></div>
+      </div>
+      <div class="dash-panels">
+        <div class="dash-panel">
+          <div class="dash-panel-title">Continue Watching <a href="404.html">View All</a></div>
+          <div class="dash-item"><div class="dash-item-title">Pushpa 2: The Rule</div><div class="dash-item-meta">Progress: <span class="ok">68%</span> · 52 min left</div></div>
+          <div class="dash-item"><div class="dash-item-title">Neon Empire — S6 E4</div><div class="dash-item-meta">Progress: <span class="ok">45%</span> · 22 min left</div></div>
+          <div class="dash-item"><div class="dash-item-title">Oppenheimer</div><div class="dash-item-meta">Progress: <span class="warn">12%</span> · 2h 38m left</div></div>
+        </div>
+        <div class="dash-panel">
+          <div class="dash-panel-title">Recommended <a href="movies.html">Browse</a></div>
+          <div class="dash-item"><div class="dash-item-title">Kalki 2898 AD</div><div class="dash-item-meta">★ 9.1 · <span class="ok">New · Telugu</span></div></div>
+          <div class="dash-item"><div class="dash-item-title">KGF Chapter 2</div><div class="dash-item-meta">★ 8.7 · <span class="warn">4K Available</span></div></div>
+          <div class="dash-item"><div class="dash-item-title">Dune: Part Two</div><div class="dash-item-meta">★ 8.7 · <span class="ok">English · 4K</span></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="popup-overlay" id="popup-overlay"><div class="popup-box"><div class="popup-icon">⚠️</div><div class="popup-title">Notice</div><p class="popup-desc"></p><button class="popup-close" onclick="closePopup()">Got It</button></div></div>
+<script src="main.js"></script>
+</body></html>

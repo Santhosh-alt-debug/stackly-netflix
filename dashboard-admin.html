@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Admin Dashboard — Stackly</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="dash-page">
+  <aside class="sidebar">
+    <div class="sidebar-brand" data-logo-click>STACK<span>LY</span></div>
+    <nav class="sidebar-nav">
+      <div class="sidebar-section-label">Platform</div>
+      <a class="sidebar-link active" href="#"><span class="s-icon">🏠</span> Overview</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">👥</span> Subscribers</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">🎬</span> Content Library</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">📊</span> Analytics</a>
+      <div class="sidebar-section-label">Operations</div>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">💰</span> Revenue</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">⚡</span> Originals</a>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">🔒</span> Permissions</a>
+      <div class="sidebar-section-label">System</div>
+      <a class="sidebar-link" href="404.html"><span class="s-icon">⚙️</span> Settings</a>
+      <a class="sidebar-link" href="#" data-logout><span class="s-icon">🚪</span> Logout</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="dash-avatar">A</div>
+        <div><div class="sidebar-username" id="dash-username">Admin</div><div class="sidebar-role">Administrator</div></div>
+      </div>
+    </div>
+  </aside>
+  <main class="dash-main">
+    <div class="dash-topbar">
+      <div class="dash-page-title">Admin Dashboard</div>
+      <div class="dash-topbar-right">
+        <span style="font-size:0.78rem;color:var(--dim)">🛡️ Control Panel</span>
+        <a href="dashboard-user.html" class="btn-nav-login" style="font-size:0.62rem;padding:7px 14px">Switch Role</a>
+      </div>
+    </div>
+    <div class="dash-content">
+      <div class="dash-welcome">Welcome, <span id="dash-welcome-name">Admin</span> 🛡️</div>
+      <p class="dash-sub">Full platform overview — subscribers, content, and revenue.</p>
+      <div class="dash-stats">
+        <div class="dash-stat"><div class="dash-stat-icon">👥</div><div><div class="dash-stat-num">50M</div><div class="dash-stat-label">Subscribers</div></div></div>
+        <div class="dash-stat"><div class="dash-stat-icon">🎬</div><div><div class="dash-stat-num">10,248</div><div class="dash-stat-label">Titles in Library</div></div></div>
+        <div class="dash-stat"><div class="dash-stat-icon">💰</div><div><div class="dash-stat-num">₹18.4Cr</div><div class="dash-stat-label">Monthly Revenue</div></div></div>
+        <div class="dash-stat"><div class="dash-stat-icon">⚡</div><div><div class="dash-stat-num">99.97%</div><div class="dash-stat-label">Uptime</div></div></div>
+      </div>
+      <div class="dash-panels">
+        <div class="dash-panel">
+          <div class="dash-panel-title">Recent Activity <a href="404.html">View Logs</a></div>
+          <div class="dash-item"><div class="dash-item-title">Pushpa 2 — 4K Upload Complete</div><div class="dash-item-meta">Status: <span class="ok">Live</span> · 4.2M views today</div></div>
+          <div class="dash-item"><div class="dash-item-title">Premium Campaign — Q3 2026</div><div class="dash-item-meta">Revenue: <span class="ok">₹2,80,000</span> · Active</div></div>
+          <div class="dash-item"><div class="dash-item-title">CDN Scale — Mumbai & Chennai</div><div class="dash-item-meta">Status: <span class="ok">Complete</span> · Yesterday</div></div>
+        </div>
+        <div class="dash-panel">
+          <div class="dash-panel-title">Pending Actions <a href="404.html">Manage</a></div>
+          <div class="dash-item"><div class="dash-item-title">Kalki 2898 AD — S2 Negotiations</div><div class="dash-item-meta">Due: <span class="warn">Jun 20</span> · Rights pending</div></div>
+          <div class="dash-item"><div class="dash-item-title">Budget — Originals Q4</div><div class="dash-item-meta">Amount: <span class="ok">₹45,00,000</span> · Awaiting approval</div></div>
+          <div class="dash-item"><div class="dash-item-title">5 New Content Licenses</div><div class="dash-item-meta">Status: <span class="warn">Under Review</span></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="popup-overlay" id="popup-overlay"><div class="popup-box"><div class="popup-icon">⚠️</div><div class="popup-title">Notice</div><p class="popup-desc"></p><button class="popup-close" onclick="closePopup()">Got It</button></div></div>
+<script src="main.js"></script>
+</body></html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Create Account — Stackly</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<nav id="navbar">
+  <a class="nav-logo" data-logo-click href="index.html"><div class="nav-logo-main">STACK<span>LY</span></div><div class="nav-logo-sub">Cinema Without Limits</div></a>
+  <div class="nav-cta"><a href="login.html" class="btn-nav-login">Sign In</a><a href="signup.html" class="btn-nav-signup">Start Free</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="javascript:history.back()" class="mobile-back-btn">&#8592; Back</a>
+  <a href="index.html">Home</a><a href="movies.html">Movies</a>
+  <div class="mobile-menu-cta"><a href="login.html" class="btn-nav-login" style="flex:1;text-align:center">Sign In</a><a href="signup.html" class="btn-nav-signup" style="flex:1;text-align:center">Start Free</a></div>
+</div>
+<div class="auth-page">
+  <div class="auth-bg"></div>
+  <div class="auth-card" style="max-width:500px">
+    <span class="auth-logo-text">STACK<span>LY</span></span>
+    <span class="auth-logo-sub">Cinema Without Limits</span>
+    <div class="auth-title">Create Account</div>
+    <div class="auth-sub">Start your free Stackly journey</div>
+    <div class="role-selector">
+      <button class="role-btn active" data-role="user">🎬 User</button>
+      <button class="role-btn" data-role="admin">🛡️ Admin</button>
+    </div>
+    <form id="signup-form">
+      <div class="form-row">
+        <div class="form-group"><label>Full Name</label><input id="signup-name" class="form-control" type="text" placeholder="Your name" data-alpha-only maxlength="16" required/></div>
+        <div class="form-group"><label>Email</label><input id="signup-email" class="form-control" type="email" placeholder="you@example.com" required/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Password</label><div class="pw-wrap"><input id="signup-password" class="form-control" type="password" placeholder="Min 6 chars" required/><button type="button" class="pw-toggle" data-pw-toggle>👁️</button></div></div>
+        <div class="form-group"><label>Confirm</label><div class="pw-wrap"><input id="signup-confirm" class="form-control" type="password" placeholder="Re-enter" required/><button type="button" class="pw-toggle" data-pw-toggle>👁️</button></div></div>
+      </div>
+      <div class="form-group"><label class="form-check" style="align-items:flex-start;gap:10px"><input type="checkbox" id="terms-check" style="margin-top:3px"/><span>I agree to Stackly's <a href="404.html" style="color:var(--gold)">Terms</a> and <a href="404.html" style="color:var(--gold)">Privacy Policy</a></span></label></div>
+      <button type="submit" class="btn-auth">Create Account</button>
+    </form>
+    <div class="auth-switch">Already have an account? <a href="login.html">Sign In</a></div>
+  </div>
+</div>
+<div class="popup-overlay" id="popup-overlay"><div class="popup-box"><div class="popup-icon">⚠️</div><div class="popup-title">Notice</div><p class="popup-desc"></p><button class="popup-close" onclick="closePopup()">Got It</button></div></div>
+<script src="main.js"></script>
+</body></html>
